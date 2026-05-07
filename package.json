@@ -1,0 +1,11 @@
+{
+  "name": "order-of-daro",
+  "version": "1.0.0",
+  "description": "The Order of Daro — Esoteric Brotherhood",
+  "scripts": {
+    "build": "echo 'Static site — no build step required'",
+    "start": "npx serve ."
+  },
+  "keywords": ["esoteric", "mystery", "brotherhood"],
+  "license": "UNLICENSED"
+}
